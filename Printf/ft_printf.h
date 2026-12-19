@@ -21,6 +21,7 @@ int		ft_printf(const char *, ...);
 char	ft_print_check(char spec, va_list args);
 int		ft_putchar(char c);
 int		ft_putstr(char *s);
+int		ft_putnbr(int n);
 int		ft_putnbr_base(unsigned int nb, const char *base);
 int		ft_print_c(char c);
 int		ft_print_s(char *str);

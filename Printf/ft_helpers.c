@@ -64,8 +64,8 @@ int	ft_percentage(void)
 
 int	ft_putnbr(int n)
 {
-	unsigned int	nb;
-	int				len;
+	long int	nb;
+	int	len;
 
 	nb = n;
 	len = 0;

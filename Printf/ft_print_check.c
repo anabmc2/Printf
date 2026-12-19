@@ -18,13 +18,13 @@ char	ft_print_check(char spec, va_list args)
 
 	count = 0;
 	if (spec == 'c')
-		count += ft_print_c(va_arg(args, char));
+		count += ft_print_c(va_arg(args, int));
 	else if (spec == 's')
 		count += ft_print_s(va_arg(args, char *));
 	else if (spec == 'p')
 		count += ft_print_p(va_arg(args, void *));
 	else if (spec == 'd' || 'i')
-		count += ft_putnbr(va_arg(args, int);
+		count += ft_putnbr(va_arg(args, int));
 	else if (spec == 'x')
 		count += ft_print_hex(va_arg(args, unsigned int), 0);
 	else if (spec == 'X')
