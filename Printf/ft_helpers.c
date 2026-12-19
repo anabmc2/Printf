@@ -96,13 +96,13 @@ int	ft_print_hex(unsigned int nb, int uppercase)
 }
 
 /*
-DONE %c Prints a single character. ERRORS
-DONE %s Prints a string (as defined by the common C convention). ERRORS
-CORRECT TRIP %p The void * pointer argument has to be printed in hexadecimal format.
-• %d Prints a decimal (base 10) number.
-• %i Prints an integer in base 10.
+-DONE- %c Prints a single character. ERRORS
+-DONE- %s Prints a string (as defined by the common C convention). ERRORS
+-CORRECT TRIP- %p The void * pointer argument has to be printed in hexadecimal format.
+-DONE- %d Prints a decimal (base 10) number.
+-DONE %i Prints an integer in base 10.
 • %u Prints an unsigned decimal (base 10) number.
-• CORRECT TRIP %x Prints a number in hexadecimal (base 16) lowercase format.
-• CORRECT TRIP %X Prints a number in hexadecimal (base 16) uppercase format.
-• DONE %% Prints a percent sign.
+- CORRECT TRIP TEST - %x Prints a number in hexadecimal (base 16) lowercase format.
+- CORRECT TRIP TEST - %X Prints a number in hexadecimal (base 16) uppercase format.
+- DONE - %% Prints a percent sign.
 */

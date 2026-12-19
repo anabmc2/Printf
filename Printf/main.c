@@ -1,21 +1,35 @@
-#include "ft_printf.h"
+#include <stdio.h>
+int ft_printf(const char *format, ...);
 
-int	main()
+int main(void)
 {
-	int ret = 0;
-	const char *str = "ba";
+    int len_orig, len_custom;
+	void *ptr = "oi";
 
-	ret = printf("%s\n", str);
-	printf("%d\n", ret);
-	ret = 0;
-	ret = ft_printf("%s\n", str);
-	printf("%d\n", ret);
+    printf("Original c: ");
+    len_orig = printf("%c", 'a');
+    printf("\nLength (printf): %d\n", len_orig);
 
+	ft_printf("My c: ");
+	len_custom = ft_printf("%c", 'a');
+	ft_printf("\nLength (ft_printf): %d\n", len_custom);
 
-	ret = printf(" %s %s %s %s %s", " - ", "", "4", "", str);
-	printf("%d\n", ret);
-	ret = 0;
-	ret = ft_printf(" %s %s %s %s %s", " - ", "", "4", "", str);
-	printf("%d\n", ret);
+	printf("Original s: ");
+    len_orig = printf("%s", "hello");
+    printf("\nLength (printf): %d\n", len_orig);
+
+	ft_printf("My s: ");
+	len_custom = ft_printf("%s", "hello");
+	ft_printf("\nLength (ft_printf): %d\n", len_custom);
+
+	printf("Original p: ");
+    len_orig = printf("%p", ptr);
+    printf("\nLength (printf): %d\n", len_orig);
+
+	ft_printf("My p: ");
+	len_custom = ft_printf("%p", ptr);
+	ft_printf("\nLength (ft_printf): %d\n", len_custom);
+
+    return 0;
 }
 
